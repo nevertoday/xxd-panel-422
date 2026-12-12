@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 422"
+  short_description: "颤线白团：把照片里的物件和人物画成围绕白色块面的憨萌漫画群像"
+  default_prompt: "Use $xxd-panel-422 to turn my photo into Wobbly White-Shape Ensemble artwork."
