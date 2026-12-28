@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 422｜Wobbly White-Shape Ensemble: keeps the photograph above and turns its people and objects below into round anthropomorphic characters with different expressions. Wobbly fuzzy-edged ink lines and minimal features shape the cast, which weaves across one irregular organic white shape on a slightly greyed warm ground. Photo-based hues, muted accents and the warm, white and black contrast create a relaxed, humorous scene. Characters scatter symmetrically with diagonal balance. A small top line sits above a chubby white-filled, black-outlined title drawn from an object, action or place in the photo; each character has an odd-shaped grumbling balloon, with a small line below. Lettering follows the characters' pen style and may use any language; Chinese uses simplified characters. Outputs PNG comparisons, design-only images or device wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-422 or asks for a wobbly-line cartoon from a photo.",
-  "short_description": "颤线白团：把照片里的物件和人物画成围绕白色块面的憨萌漫画群像",
+  "short_description": "圆脸小物件·毛边墨线手绘·模切贴纸：把照片里的物件和人物画成围绕白色块面的憨萌漫画群像",
   "zh-CN": {
-    "name": "颤线白团",
+    "name": "圆脸小物件·毛边墨线手绘·模切贴纸",
+    "old_name": "颤线白团",
+    "open": "七嘴八舌的拌嘴声先冒了出来，连铁栏杆和陶杯都长出了五官，挤在白块里抢着说话。",
+    "points": [
+      {
+        "title": "釉面陶杯变小陶偶",
+        "text": "右边的杯子抱起胳膊，左边的正挥着短手，这是三只陶杯那张。杯身的釉光和刻纹都留着，外圈包上毛边黑线，添了五官和小脚。拿着还带陶釉的滑溜劲，摆在桌上倒像彩绘小陶偶。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "外圈排满，缝里透白",
+        "text": "鼻尖开会那张，灰狗把鼻子贴在橘狗脸上，外圈围着凑热闹的小狗。小狗和对白框把外圈排满了，角色缝里和垫子褶皱间透出白底。边上排得再密，毛团和字也不打架，一圈吐槽能顺当读完。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "角色挤成一团，还挂满对白框的时候，想画得不乱，就先把明度分成三阶：底色定成含灰中调，中间铺一块不规则的纯白。让角色跨在白块边缘，字和画都用同一支毛边黑笔，人再多也能分得清。",
+    "trick_prompt": "中调含灰暖色底，中央铺不规则纯白块，用毛边黑颤线画圆钝拟人角色跨在边缘；配异形对白框和白填黑边圆胖标题。",
+    "when": "照片里有几样能搭话的东西就能用：一笼包子、一排杯子，或者凑在一块的宠物。",
     "tagline": "把照片里的物件和人物画成围绕白色块面的憨萌漫画群像。",
     "look": "上半保留原照片的真实摄影风貌，下半把照片中的人物与物件概括成几只表情各异的圆钝拟人小角色。角色用颤抖毛边的黑色墨线、极简五官和漫符来画，穿插在中央不规则有机白块的边缘，和白块只以墨线分界；背景是随照片变化的中调含灰暖色，点缀色小而低纯。版面沿中轴对称，角色散点错落、以对角配重，图文占据下半大半并留窄边距。顶部有一行小字，下面是组内最大的白填黑描边圆胖标题；每个角色旁有一个异形对白框写一句吐槽，底部另有一行小字，文字不限语种，中文用简体。",
     "traits": [
